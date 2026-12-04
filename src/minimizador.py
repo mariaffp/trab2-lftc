@@ -1,4 +1,4 @@
-def completar_afd(estados, alfabeto, finais, transicoes):
+def completar_afd(estados, alfabeto, transicoes):
     """
     Passo 0 (Slides): Completa o AFD M de entrada.
     Se algum estado não possuir transição para algum símbolo do alfabeto,
@@ -92,7 +92,7 @@ def minimizar(estados, alfabeto, inicial, finais, transicoes):
     print("\n--- Passo a Passo da Minimização ---")
 
     # Passo 0: Completar o AFD M de entrada
-    estados, transicoes, foi_completado = completar_afd(estados, alfabeto, finais, transicoes)
+    estados, transicoes, foi_completado = completar_afd(estados, alfabeto, transicoes)
     if foi_completado:
         print(f"[Passo 0] AFD incompleto: adicionado estado não final '{estados[-1]}' para transições faltantes.")
     else:
