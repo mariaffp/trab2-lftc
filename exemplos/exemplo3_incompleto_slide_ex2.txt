@@ -1,0 +1,10 @@
+estados: 1 2 3 4
+alfabeto: a b
+inicial: 1
+finais: 4
+1 a 2
+1 b 3
+2 b 4
+3 b 4
+4 a 4
+4 b 4

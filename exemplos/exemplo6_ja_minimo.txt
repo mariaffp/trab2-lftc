@@ -1,0 +1,12 @@
+estados: q00 q01 q10 q11
+alfabeto: 0 1
+inicial: q00
+finais: q00
+q00 0 q10
+q00 1 q01
+q01 0 q11
+q01 1 q00
+q10 0 q00
+q10 1 q11
+q11 0 q01
+q11 1 q10
